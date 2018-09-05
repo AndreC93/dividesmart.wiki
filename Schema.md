@@ -16,6 +16,7 @@
 * has_many `bills`, `friends`, and `comments`
 * has_one `transaction_history`
 
+
 ## `friends`
 
 | column name | data type | details |
@@ -28,6 +29,7 @@
 * index on `friend1_id` and `friend2_id` combo
 * belongs_to `users` through `friend1_id` and `friend2_id`
 
+
 ## `bills`
 
 | column name | data type | details |
@@ -38,6 +40,7 @@
 | created_at | string | not null |
 | updated_at | string | not null |
 * `has_many` `debtors`, `creditors`, and `comments`
+
 
 ## `debtors`
 
@@ -52,6 +55,7 @@
 * `belongs_to` `users` through `debtor_id`
 * `belongs_to` `bills` through `bill_id`
 
+
 ## `creditors`
 
 | column name | data type | details |
@@ -64,6 +68,7 @@
 | updated_at | string | not null |
 * `belongs_to` `users` through `creditor_id`
 * `belongs_to` `bills` through `bill_id`
+
 
 ## `comments`
 
