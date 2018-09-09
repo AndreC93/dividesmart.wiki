@@ -28,8 +28,8 @@ The following routes, defined within `App`, will render between `Navbar` and `Fo
     * `UserShow`
         * `BillsIndex`
              * `BillItem`
-                * 'CommentIndex'
-                * 'CommentForm'
+                * `CommentIndex`
+                * `CommentForm`
 * `/activity`
     * `RecentActivity`
          * `BillsIndex`
@@ -40,5 +40,5 @@ The following routes, defined within `App`, will render between `Navbar` and `Fo
     * `BillsIndex`
         * `BillItem`
             * `BillShow`
-                * 'CommentIndex'
-                * 'CommentForm'
+                * `CommentIndex`
+                * `CommentForm`
