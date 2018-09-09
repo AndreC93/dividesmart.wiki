@@ -36,39 +36,26 @@
 |---|---|---|
 | id | integer | not null, primary key |
 | creator_id | integer | not null, indexed, foreign key |
+| category | string | default: 'general', indexed |
+| amount | float | not null |
 | description | string | optional: true |
 | created_at | string | not null |
 | updated_at | string | not null |
 * `has_many` `debtors`, `creditors`, and `comments`
 
 
-## `debtors`
+## `payments`
 
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
 | bill_id | integer | not null, indexed, foreign key |
-| debtor_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
 | amount | float | not null |
 | created_at | string | not null |
 | updated_at | string | not null |
-* `belongs_to` `users` through `debtor_id`
+* `belongs_to` `users` through `user_id`
 * `belongs_to` `bills` through `bill_id`
-
-
-## `creditors`
-
-| column name | data type | details |
-|---|---|---|
-| id | integer | not null, primary key |
-| bill_id | integer | not null, indexed, foreign key |
-| creditor_id | integer | not null, indexed, foreign key |
-| amount | float | not null |
-| created_at | string | not null |
-| updated_at | string | not null |
-* `belongs_to` `users` through `creditor_id`
-* `belongs_to` `bills` through `bill_id`
-
 
 ## `comments`
 
