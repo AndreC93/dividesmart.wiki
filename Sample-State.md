@@ -27,12 +27,14 @@
           id: 1,
           creator_id: 1,
           category: 'General'
-          amount: 12
+          amount: 3.50
           description: 'Tacos'
         },
         2: {
           id: 2, 
           creator_id: 2,
+          category: 'General'
+          amount: 8.65
           description: 'Burgers'
         }
       },
