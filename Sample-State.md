@@ -26,6 +26,8 @@
         1: {
           id: 1,
           creator_id: 1,
+          category: 'General'
+          amount: 12
           description: 'Tacos'
         },
         2: {
@@ -34,31 +36,29 @@
           description: 'Burgers'
         }
       },
-      debtors: {
+      payments: {
         1: {
           id: 1,
           bill_id: 1,
-          debtor_id: 1,
-          amount: 3.50
+          user_id: 1,
+          amount: -3.50
         },
         2: {
           id: 2,
           bill_id: 2,
-          debtor_id: 2,
-          amount: 8.65
-        }
-      },
-      creditors: {
-        1: {
-          id: 1,
+          user_id: 2,
+          amount: -8.65
+        },
+        3: {
+          id: 3,
           bill_id: 1,
-          creditor_id: 2,
+          user_id: 2,
           amount: 3.50
         },
-        2: {
-          id: 2,
+        4: {
+          id: 4,
           bill_id: 2,
-          creditor_id: 1,
+          user_id: 1,
           amount: 8.65
         }
       }
