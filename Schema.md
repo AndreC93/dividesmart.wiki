@@ -11,7 +11,6 @@
 | session_token | string | not null, indexed, unique |
 | created_at | string | not null |
 | updated_at | string | not null |
-* index on `username, unique: true`
 * index on `session_token, unique: true`
 * has_many `bills`, `friends`, and `comments`
 * has_one `transaction_history`
