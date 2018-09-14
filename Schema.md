@@ -21,12 +21,12 @@
 | column name | data type | details |
 |---|---|---|
 | id | integer | not null, primary key |
-| friend1_id | integer | not null, indexed, foreign key |
-| friend2_id | integer | not null, indexed, foreign key |
+| user_id | integer | not null, indexed, foreign key |
+| friend_id | integer | not null, indexed, foreign key |
 | created_at | string | not null |
 | updated_at | string | not null |
-* index on `friend1_id` and `friend2_id` combo
-* belongs_to `users` through `friend1_id` and `friend2_id`
+* index on `user_id` and `friend_id` combo
+* belongs_to `user` through `user_id` and `friend_id`
 
 
 ## `bills`
