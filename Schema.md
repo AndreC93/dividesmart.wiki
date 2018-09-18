@@ -36,7 +36,7 @@
 | id | integer | not null, primary key |
 | creator_id | integer | not null, indexed, foreign key |
 | category | string | not null, default: 'General', indexed |
-| amount | decimal | not null |
+| balance | decimal | not null |
 | description | string | not null |
 | created_at | string | not null |
 | updated_at | string | not null |
