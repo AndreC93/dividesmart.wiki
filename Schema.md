@@ -37,7 +37,7 @@
 | creator_id | integer | not null, indexed, foreign key |
 | category | string | not null, default: 'General', indexed |
 | amount | float | not null |
-| description | string | optional: true |
+| description | string | not null |
 | created_at | string | not null |
 | updated_at | string | not null |
 * `has_many` `debtors`, `creditors`, and `comments`
