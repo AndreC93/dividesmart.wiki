@@ -36,7 +36,7 @@
 | id | integer | not null, primary key |
 | creator_id | integer | not null, indexed, foreign key |
 | category | string | not null, default: 'General', indexed |
-| amount | float | not null |
+| amount | decimal | not null |
 | description | string | not null |
 | created_at | string | not null |
 | updated_at | string | not null |
@@ -50,7 +50,7 @@
 | id | integer | not null, primary key |
 | bill_id | integer | not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
-| amount | float | not null |
+| amount | decimal | not null |
 | type | string | not null, default: 'debt' |
 | created_at | string | not null |
 | updated_at | string | not null |
