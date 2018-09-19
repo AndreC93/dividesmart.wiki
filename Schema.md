@@ -51,7 +51,6 @@
 | bill_id | integer | not null, indexed, foreign key |
 | user_id | integer | not null, indexed, foreign key |
 | amount | decimal | not null |
-| type | string | not null, default: 'debt' |
 | created_at | string | not null |
 | updated_at | string | not null |
 * `belongs_to` `users` through `user_id`
